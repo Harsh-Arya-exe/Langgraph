@@ -1,0 +1,6 @@
+langchain
+langgraph
+langchain_huggingface
+dotenv
+langchain_groq
+langgraph-checkpoint-sqlite
